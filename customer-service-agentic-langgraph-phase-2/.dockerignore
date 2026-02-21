@@ -1,0 +1,35 @@
+# Keep context small: ignore common unwanted files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+venv/
+.venv/
+env/
+
+# Git
+.git/
+
+# Local databases / vector stores
+chroma_data/
+chroma_data_local/
+*.sqlite3
+local.db
+
+# Notebooks & large docs
+notebooks/
+*.ipynb
+*.pdf
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Environment files
+.env
+
+# Dockerfile and requirements must be included
+!Dockerfile
+!requirements.txt
